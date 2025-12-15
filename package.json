@@ -1,0 +1,24 @@
+{
+  "name": "@boristype/http-handler",
+  "version": "1.0.0-alpha.1",
+  "description": "",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "npx btc"
+  },
+  "author": "punkhomov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BorisType/http-handler.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BorisType/http-handler/issues"
+  },
+  "homepage": "https://github.com/BorisType/http-handler#readme",
+  "devDependencies": {
+    "btc": "file:../BorisType/btc",
+    "@boristype/types": "^1.0.0-alpha.3"
+  },
+  "ws:package": "lib"
+}
